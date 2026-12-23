@@ -1,3 +1,7 @@
+enhancePostContent 2026.12.23
+===========================================================
+* [fix] Twitter filter ignores links and code
+
 enhancePostContent 2026.11.23
 ===========================================================
 * [new] Filters terms for an AI assistant connected with ClaudetteMcp (list_enhanced_terms, set_enhanced_term)

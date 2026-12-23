@@ -21,7 +21,7 @@ $this->registerModule(
     'Enhance post content',
     'Add features to words in post content',
     'Jean-Christian Denis and Contributors',
-    '2026.11.23',
+    '2026.12.23',
     [
         'type'        => 'plugin',
         'requires'    => [['core', '2.40']],
@@ -30,6 +30,6 @@ $this->registerModule(
         'support'     => 'https://github.com/JcDenis/' . $this->id . '/issues',
         'details'     => 'https://github.com/JcDenis/' . $this->id . '/',
         'repository'  => 'https://raw.githubusercontent.com/JcDenis/' . $this->id . '/master/dcstore.xml',
-        'date'        => '2026-11-22T23:18:23+00:00',
+        'date'        => '2026-12-23T07:03:33+00:00',
     ]
 );
